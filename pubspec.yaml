@@ -1,0 +1,28 @@
+name: hn_crypto_scanner
+description: Personal crypto spot scanner with background execution and alerts.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  web_socket_channel: ^3.0.3
+  hive_ce: ^2.25.0
+  hive_ce_flutter: ^2.6.2
+  connectivity_plus: ^6.1.0
+  shared_preferences: ^2.3.0
+  flutter_background_service: ^5.1.0
+  flutter_local_notifications: ^23.0.4
+  permission_handler: ^13.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  test: ^1.25.0
+
+flutter:
+  uses-material-design: true
